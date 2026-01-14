@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Visual Logic Builder",
+  "description": "A visual editor to build complex logic rules, export to JSON, and generate domain-specific code.",
+  "requestFramePermissions": []
+}
